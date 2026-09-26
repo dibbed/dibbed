@@ -22,11 +22,11 @@ Voice-chat audio streaming and playback management platform for Telegram groups 
 - Coordinates playback queues and state transitions using Redis-backed short-lived locks (`SET NX PX`) alongside asynchronous PostgreSQL.
 - Restricts worker concurrency with bounded semaphores and handles Telegram `FloodWait` responses via exponential backoff.
 
-### [windows-agent-mcp](https://github.com/dibbed/windows-agent-mcp)
-Model Context Protocol (MCP) server providing Windows OS automation, background job execution, and remote agent connectivity.
+### [computerpilot-mcp](https://github.com/dibbed/computerpilot-mcp)
+Cross-platform Model Context Protocol (MCP) runtime for supervised computer use, developer automation, durable execution, and recovery-aware agent workflows.
 
-- Exposes Windows filesystem, Registry, and process management tools through the Python MCP SDK, secured by token-authenticated loopback endpoints.
-- Supervises long-running subprocesses with non-blocking async stream capture, SQLite job state persistence, and clean process-tree termination.
+- Exposes typed capabilities for filesystem editing, code intelligence and LSP, Git, testing, terminal/process execution, browser automation, durable jobs, workflows, and system inspection across Windows, Linux, and macOS, with native desktop and semantic UI Automation on Windows.
+- Implements persistent job and workflow state, transactional mutation guards, crash/restart reconciliation, platform-specific process ownership, capability-gated backends, and verified Secure Tunnel runtime management with deterministic cross-platform release validation.
 
 ### [cli-orchestrator](https://github.com/dibbed/cli-orchestrator)
 Dual-agent execution harness managing task delegation between an orchestrator model and an isolated worker subprocess.
