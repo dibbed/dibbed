@@ -1,9 +1,9 @@
 # Ali Khalili
 
 **Backend & Systems Automation Engineer**  
-[Telegram](https://t.me/dibbed) · [Email](mailto:ali0.0kh1380@gmail.com) · [GitHub](https://github.com/dibbed)
+[Portfolio](https://dibbed.github.io/) · [Telegram](https://t.me/dibbed) · [Email](mailto:ali0.0kh1380@gmail.com) · [GitHub](https://github.com/dibbed)
 
-Backend and systems automation engineer specializing in asynchronous Python services, MTProto automation, and Redis-backed task queues. Builds local MCP tooling, service automation utilities, and proxy routing pipelines for network-constrained deployments.
+Python developer focused on asynchronous backend services, MTProto automation, developer tooling, and retrieval systems. Current public projects include ComputerPilot MCP, TenantRAG, Psychology Atlas, and an interactive chemistry explorer. I also study psychology, with an interest in the intersection of software and learning.
 
 ## Core Engineering Areas
 
@@ -27,6 +27,24 @@ Cross-platform Model Context Protocol (MCP) runtime for supervised computer use,
 
 - Exposes typed capabilities for filesystem editing, code intelligence and LSP, Git, testing, terminal/process execution, browser automation, durable jobs, workflows, and system inspection across Windows, Linux, and macOS, with native desktop and semantic UI Automation on Windows.
 - Implements persistent job and workflow state, transactional mutation guards, crash/restart reconciliation, platform-specific process ownership, capability-gated backends, and verified Secure Tunnel runtime management with deterministic cross-platform release validation.
+
+### [TenantRAG](https://github.com/dibbed/tenant-rag)
+FastAPI retrieval framework designed around tenant-scoped authentication, data isolation, and semantic search.
+
+- Separates vector storage and semantic caching by tenant, with authenticated request boundaries.
+- Uses hashed API keys, request validation, and documented security constraints. Storage isolation is not presented as encryption at rest.
+
+### [Psychology Atlas](https://github.com/dibbed/psychology-atlas)
+Persian-first educational psychology platform with Django/DRF, Next.js, and sourced knowledge graphs.
+
+- Organizes educational psychology content, Brain Atlas references, and assessment instrument metadata.
+- Documents scientific provenance and licensing boundaries; it is not a diagnostic or clinical tool.
+
+### [Smart Periodic Table](https://github.com/dibbed/smart-periodic-table-fullstack)
+Interactive chemistry explorer built using React, Three.js, and a Node/Express backend.
+
+- Covers 118 chemical elements with search, 3D visualization, and chemistry challenges.
+- **[Live demo](https://dibbed.github.io/smart-periodic-table-fullstack/)** is a static GitHub Pages build; the Express/SQLite backend is part of the repository, not the hosted demo.
 
 ### [cli-orchestrator](https://github.com/dibbed/cli-orchestrator)
 Dual-agent execution harness managing task delegation between an orchestrator model and an isolated worker subprocess.
@@ -77,4 +95,3 @@ Background service watchdogs tracking host health and recovering failed applicat
 - [jobvision-auto-apply](https://github.com/dibbed/jobvision-auto-apply) — Headless Playwright automation pipeline for job application filtering with stored session state and Gemini API candidate matching.
 - [nginx-ssl-auto](https://github.com/dibbed/nginx-ssl-auto) — Automated Nginx reverse proxy configuration and Let's Encrypt TLS certificate provisioning CLI.
 - [redis-mongo-backup-tool](https://github.com/dibbed/redis-mongo-backup-tool) — Environment-driven CLI for pattern-based Redis keyspace exports and MongoDB database backups.
-- [smart-periodic-table-fullstack](https://github.com/dibbed/smart-periodic-table-fullstack) — Interactive 3D chemical element explorer built with React, Three.js, Node.js, and SQLite.
