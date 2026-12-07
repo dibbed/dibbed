@@ -20,7 +20,7 @@ Self-hosted Telegram audio and video streaming system with MTProto helper-accoun
 
 - Orchestrates playback and recovery using Kurigram, PyTgCalls, and FFmpeg, with Redis-backed coordination and asynchronous PostgreSQL persistence.
 - Isolates instances through dedicated databases, scoped Redis keys, separate runtime directories, and explicit distributed-lock ownership.
-- Distributes a Python 3.11/3.12 application CLI through PyPI Trusted Publishing (initial alpha release), with CI validation of wheel installation, database migrations, and real Redis/PostgreSQL lock contention.
+- Distributes a Python 3.11/3.12 application CLI through PyPI Trusted Publishing (initial alpha release 0.1.0), with CI validation of wheel installation, database migrations, and real Redis/PostgreSQL lock contention.
 
 ### [computerpilot-mcp](https://github.com/dibbed/computerpilot-mcp)
 Cross-platform Model Context Protocol (MCP) runtime for supervised computer use, developer automation, durable execution, and recovery-aware agent workflows.
@@ -33,6 +33,7 @@ FastAPI retrieval framework designed around tenant-scoped authentication, data i
 
 - Separates vector storage and semantic caching by tenant, with authenticated request boundaries.
 - Uses hashed API keys, request validation, and documented security constraints. Storage isolation is not presented as encryption at rest.
+- Implements bilingual English/Persian BM25 and dense retrieval fusion, reranking, and tenant-scoped cache invalidation. The [offline evaluation report](https://github.com/dibbed/tenant-rag/blob/main/docs/reviews/tenant-rag-hardening/rag-evaluation-report.md) documents a versioned 160-query corpus (100 development, 60 held-out), deterministic scoring, and its limits; these are not live LLM quality claims.
 
 ### [Psychology Atlas](https://github.com/dibbed/psychology-atlas)
 Persian-first educational psychology platform with Django/DRF, Next.js, and sourced knowledge graphs.
