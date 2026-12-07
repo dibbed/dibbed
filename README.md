@@ -48,10 +48,10 @@ Persian-first educational chemistry explorer built with React, Three.js, Express
 - **[Live demo](https://dibbed.github.io/smart-periodic-table-fullstack/)** runs statically on GitHub Pages; the same React UI can use the Express/SQLite API locally. [CI and browser tests](https://github.com/dibbed/smart-periodic-table-fullstack/actions/workflows/ci.yml) check both runtimes, including mobile interaction.
 
 ### [cli-orchestrator](https://github.com/dibbed/cli-orchestrator)
-Dual-agent execution harness managing task delegation between an orchestrator model and an isolated worker subprocess.
+Dual-agent execution harness managing task delegation between an orchestrator and a separate worker subprocess.
 
-- Isolates worker subshells in dedicated directories using subprocess stdin decoupling (`subprocess.DEVNULL`) and fenced JSON message contracts.
-- Catches command timeouts, rate limits, and malformed outputs through mapped exit codes and regex stream inspection.
+- Uses separate worker directories, bounded output capture and structured JSON contracts; subprocess separation is not a security sandbox.
+- Handles timeouts, nonzero exits, rate limits and malformed outputs, with best-effort process-tree cleanup. [Offline CI](https://github.com/dibbed/cli-orchestrator/actions/workflows/ci.yml) verifies mock workflows on Windows and Linux.
 
 ### [TTSKit](https://github.com/dibbed/TTSKit-multi-engine-tts) · [PyPI](https://pypi.org/project/ttskit-multi-engine/)
 
@@ -62,10 +62,10 @@ Published Python text-to-speech SDK and CLI with Edge TTS, gTTS, and offline Pip
 - [Persian CPU benchmark and audio samples](https://github.com/dibbed/TTSKit-multi-engine-tts/blob/main/docs/benchmark-persian.md) and [public releases](https://github.com/dibbed/TTSKit-multi-engine-tts/releases). Benchmark results are environment-specific, not production throughput claims.
 
 ### [iranconcert_scanner](https://github.com/dibbed/iranconcert_scanner)
-Automated seat detection and reservation scanner for ticket checkout flows using Playwright.
+Playwright-based seating-map inspection project with guarded browser lifecycle and manual order submission by default.
 
 - Analyzes venue seating layouts via injected DOM scripts to detect contiguous available seat blocks matching party-size requirements.
-- Preserves authenticated browser session state and recovers from transient network failures through configurable retry loops.
+- Validates local configuration, bounds selection actions, prevents duplicate clicks and closes partially initialized browser resources. [Regression tests](https://github.com/dibbed/iranconcert_scanner/actions/workflows/ci.yml) use offline fixtures, not live ticket purchases.
 
 ## Production / Private Systems
 
@@ -95,6 +95,6 @@ Background service watchdogs tracking host health and recovering failed applicat
 
 ## Other Projects
 
-- [jobvision-auto-apply](https://github.com/dibbed/jobvision-auto-apply) — Headless Playwright automation pipeline for job application filtering with stored session state and Gemini API candidate matching.
-- [nginx-ssl-auto](https://github.com/dibbed/nginx-ssl-auto) — Automated Nginx reverse proxy configuration and Let's Encrypt TLS certificate provisioning CLI.
-- [redis-mongo-backup-tool](https://github.com/dibbed/redis-mongo-backup-tool) — Environment-driven CLI for pattern-based Redis keyspace exports and MongoDB database backups.
+- [jobvision-auto-apply](https://github.com/dibbed/jobvision-auto-apply) — Playwright listing filters with atomic local state, optional Gemini matching and preview-only default; live attempts require explicit confirmation and pending-state review.
+- [nginx-ssl-auto](https://github.com/dibbed/nginx-ssl-auto) — Nginx reverse proxy and Certbot provisioning CLI with configuration validation, staged writes, previous-state rollback and offline regression tests.
+- [redis-mongo-backup-tool](https://github.com/dibbed/redis-mongo-backup-tool) — Streaming binary-safe Redis backups with integrity checks and absolute expiry, plus staged MongoDB archives and explicit legacy restore support.
