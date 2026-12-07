@@ -18,6 +18,10 @@ Python developer focused on asynchronous backend services, MTProto automation, d
 ### [Telegram Voice Streamer](https://github.com/dibbed/telegram-voice-streamer)
 Self-hosted Telegram audio and video playback bot with MTProto helper-account pools, group administration, and subscription-credit management.
 
+[![PyPI](https://img.shields.io/pypi/v/telegram-voice-streamer)](https://pypi.org/project/telegram-voice-streamer/) · [PyPI package](https://pypi.org/project/telegram-voice-streamer/)
+
+- Published Python application with a CLI for instance configuration, diagnostics, migrations and runtime startup. The initial release is alpha; the installed wheel and disposable PostgreSQL migrations are verified in CI.
+
 - Coordinates playback queues, helper capacity, and recovery using Kurigram, PyTgCalls, FFmpeg, PostgreSQL, and Redis.
 - Supports instance-scoped state, dedicated databases, and separate runtime directories.
 - Includes automated regression tests and operational runbooks; live-service capacity and production availability are not independently validated.
