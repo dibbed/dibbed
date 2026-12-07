@@ -3,7 +3,7 @@
 **Backend & Systems Automation Engineer**  
 [Portfolio](https://dibbed.github.io/) · [Telegram](https://t.me/dibbed) · [Email](mailto:ali0.0kh1380@gmail.com) · [GitHub](https://github.com/dibbed)
 
-Python developer focused on asynchronous backend services, MTProto automation, developer tooling, and retrieval systems. Current public projects include ComputerPilot MCP, TenantRAG, Psychology Atlas, the published TTSKit speech SDK, and an interactive chemistry explorer. I also study psychology, with an interest in the intersection of software and learning.
+Python developer focused on asynchronous backend services, MTProto automation, developer tooling, and retrieval systems. Current public projects include ComputerPilot MCP, TenantRAG, Psychology Atlas, published Python packages for speech synthesis and Telegram voice streaming, and an interactive chemistry explorer. I also study psychology, with an interest in the intersection of software and learning.
 
 ## Core Engineering Areas
 
@@ -15,16 +15,12 @@ Python developer focused on asynchronous backend services, MTProto automation, d
 
 ## Featured Engineering Projects
 
-### [Telegram Voice Streamer](https://github.com/dibbed/telegram-voice-streamer)
-Self-hosted Telegram audio and video playback bot with MTProto helper-account pools, group administration, and subscription-credit management.
+### [Telegram Voice Streamer](https://github.com/dibbed/telegram-voice-streamer) · [PyPI](https://pypi.org/project/telegram-voice-streamer/)
+Self-hosted Telegram audio and video streaming system with MTProto helper-account pools, group administration, and subscription-credit management.
 
-[![PyPI](https://img.shields.io/pypi/v/telegram-voice-streamer)](https://pypi.org/project/telegram-voice-streamer/) · [PyPI package](https://pypi.org/project/telegram-voice-streamer/)
-
-- Published Python application with a CLI for instance configuration, diagnostics, migrations and runtime startup. The initial release is alpha; the installed wheel and disposable PostgreSQL migrations are verified in CI.
-
-- Coordinates playback queues, helper capacity, and recovery using Kurigram, PyTgCalls, FFmpeg, PostgreSQL, and Redis.
-- Supports instance-scoped state, dedicated databases, and separate runtime directories.
-- Includes automated regression tests and operational runbooks; live-service capacity and production availability are not independently validated.
+- Orchestrates playback and recovery using Kurigram, PyTgCalls, and FFmpeg, with Redis-backed coordination and asynchronous PostgreSQL persistence.
+- Isolates instances through dedicated databases, scoped Redis keys, separate runtime directories, and explicit distributed-lock ownership.
+- Distributes a Python 3.11/3.12 application CLI through PyPI Trusted Publishing (initial alpha release), with CI validation of wheel installation, database migrations, and real Redis/PostgreSQL lock contention.
 
 ### [computerpilot-mcp](https://github.com/dibbed/computerpilot-mcp)
 Cross-platform Model Context Protocol (MCP) runtime for supervised computer use, developer automation, durable execution, and recovery-aware agent workflows.
