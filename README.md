@@ -7,6 +7,9 @@ Python developer focused on asynchronous backend services, MTProto automation, d
 
 ## Try a project
 
+[Try actual project samples](https://dibbed.github.io/try/) · [Search all eleven project guides](https://dibbed.github.io/guides/)
+
+
 | Interested in | Start here |
 | --- | --- |
 | Local AI coding tools | [ComputerPilot recorded read-only demo](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) |
