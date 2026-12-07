@@ -41,10 +41,11 @@ Persian-first educational psychology platform with Django/DRF, Next.js, and sour
 - Documents scientific provenance and licensing boundaries; it is not a diagnostic or clinical tool.
 
 ### [Smart Periodic Table](https://github.com/dibbed/smart-periodic-table-fullstack)
-Interactive chemistry explorer built using React, Three.js, and a Node/Express backend.
+Persian-first educational chemistry explorer built with React, Three.js, Express and SQLite.
 
-- Covers 118 chemical elements with search, 3D visualization, and chemistry challenges.
-- **[Live demo](https://dibbed.github.io/smart-periodic-table-fullstack/)** is a static GitHub Pages build; the Express/SQLite backend is part of the repository, not the hosted demo.
+- Covers 118 element records from one canonical dataset, with search, comparisons, practice quizzes and schematic 3D shell models.
+- Uses conservative, simplified phase estimates and distinguishes unavailable and predicted data; see [scientific limitations and provenance](https://github.com/dibbed/smart-periodic-table-fullstack/blob/main/docs/DATA_AND_SCIENCE.md).
+- **[Live demo](https://dibbed.github.io/smart-periodic-table-fullstack/)** runs statically on GitHub Pages; the same React UI can use the Express/SQLite API locally. [CI and browser tests](https://github.com/dibbed/smart-periodic-table-fullstack/actions/workflows/ci.yml) check both runtimes, including mobile interaction.
 
 ### [cli-orchestrator](https://github.com/dibbed/cli-orchestrator)
 Dual-agent execution harness managing task delegation between an orchestrator model and an isolated worker subprocess.
