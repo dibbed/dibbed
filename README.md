@@ -15,12 +15,12 @@ Python developer focused on asynchronous backend services, MTProto automation, d
 
 ## Featured Engineering Projects
 
-### [tg-vc-player-saas](https://github.com/dibbed/tg-vc-player-saas)
-Voice-chat audio streaming and playback management platform for Telegram groups using MTProto userbot session pools.
+### [Telegram Voice Streamer](https://github.com/dibbed/telegram-voice-streamer)
+Self-hosted Telegram audio and video playback bot with MTProto helper-account pools, group administration, and subscription-credit management.
 
-- Routes userbot sessions across concurrent group calls using Pyrogram, PyTgCalls WebRTC streaming, and FFmpeg audio transcoding.
-- Coordinates playback queues and state transitions using Redis-backed short-lived locks (`SET NX PX`) alongside asynchronous PostgreSQL.
-- Restricts worker concurrency with bounded semaphores and handles Telegram `FloodWait` responses via exponential backoff.
+- Coordinates playback queues, helper capacity, and recovery using Kurigram, PyTgCalls, FFmpeg, PostgreSQL, and Redis.
+- Supports instance-scoped state, dedicated databases, and separate runtime directories.
+- Includes automated regression tests and operational runbooks; live-service capacity and production availability are not independently validated.
 
 ### [computerpilot-mcp](https://github.com/dibbed/computerpilot-mcp)
 Cross-platform Model Context Protocol (MCP) runtime for supervised computer use, developer automation, durable execution, and recovery-aware agent workflows.
