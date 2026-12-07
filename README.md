@@ -12,7 +12,7 @@ Python developer focused on asynchronous backend services, MTProto automation, d
 
 | Interested in | Start here |
 | --- | --- |
-| Local AI coding tools | [ComputerPilot recorded read-only demo](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) |
+| Local AI computer use and automation | [ComputerPilot read-only demo](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) |
 | Persian and offline speech | [TTSKit installation and real audio sample](https://github.com/dibbed/TTSKit-multi-engine-tts#ttskit) |
 | Multi-tenant document retrieval | [TenantRAG bilingual evaluation](https://github.com/dibbed/tenant-rag/blob/main/docs/reviews/tenant-rag-hardening/rag-evaluation-report.md) |
 | Telegram voice-chat playback | [Voice Streamer package and prerequisites](https://github.com/dibbed/telegram-voice-streamer/blob/main/docs/PYPI.md) |
@@ -40,10 +40,10 @@ Self-hosted Telegram audio and video streaming system with MTProto helper-accoun
 - Distributes a Python 3.11/3.12 application CLI through PyPI Trusted Publishing (initial alpha release 0.1.0), with CI validation of wheel installation, database migrations, and real Redis/PostgreSQL lock contention.
 
 ### [computerpilot-mcp](https://github.com/dibbed/computerpilot-mcp)
-Cross-platform Model Context Protocol (MCP) runtime for supervised computer use, developer automation, durable execution, and recovery-aware agent workflows.
+Local-first Model Context Protocol (MCP) runtime for computer use, software development, document operations, and durable automation.
 
-- Exposes typed capabilities for filesystem editing, code intelligence and LSP, Git, testing, terminal/process execution, browser automation, durable jobs, workflows, and system inspection on supported Windows and Linux hosts, with native desktop and semantic UI Automation on Windows; macOS source execution is experimental.
-- Implements persistent job and workflow state, transactional mutation guards, crash/restart reconciliation, platform-specific process ownership, capability-gated backends, and verified Secure Tunnel runtime management with deterministic cross-platform release validation.
+- Exposes typed capabilities for filesystem editing, code intelligence and LSP, Git, testing, terminal/process execution, browser automation, document operations, durable jobs, workflows, and system inspection on supported Windows and Linux hosts, with native desktop and semantic UI Automation on Windows; macOS source execution is experimental.
+- Implements persistent job and workflow state, transactional mutation guards, crash/restart reconciliation, platform-specific process ownership, capability-gated backends, and managed Secure Tunnel runtime support. [First-use example](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) and [technical comparison](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/COMPARISON.md) describe the practical workflow and trade-offs.
 
 ### [TenantRAG](https://github.com/dibbed/tenant-rag)
 FastAPI retrieval framework designed around tenant-scoped authentication, data isolation, and semantic search.
