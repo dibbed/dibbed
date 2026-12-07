@@ -5,6 +5,20 @@
 
 Python developer focused on asynchronous backend services, MTProto automation, developer tooling, and retrieval systems. Current public projects include ComputerPilot MCP, TenantRAG, Psychology Atlas, published Python packages for speech synthesis and Telegram voice streaming, and an interactive chemistry explorer. I also study psychology, with an interest in the intersection of software and learning.
 
+## Try a project
+
+| Interested in | Start here |
+| --- | --- |
+| Local AI coding tools | [ComputerPilot recorded read-only demo](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) |
+| Persian and offline speech | [TTSKit installation and real audio sample](https://github.com/dibbed/TTSKit-multi-engine-tts#ttskit) |
+| Multi-tenant document retrieval | [TenantRAG bilingual evaluation](https://github.com/dibbed/tenant-rag/blob/main/docs/reviews/tenant-rag-hardening/rag-evaluation-report.md) |
+| Telegram voice-chat playback | [Voice Streamer package and prerequisites](https://github.com/dibbed/telegram-voice-streamer/blob/main/docs/PYPI.md) |
+| Psychology learning software | [Psychology Atlas visual tour](https://github.com/dibbed/psychology-atlas#visual-tour) |
+| Interactive chemistry | [Open the live periodic table](https://dibbed.github.io/smart-periodic-table-fullstack/) |
+| Agent orchestration | [Run the offline CLI mock](https://github.com/dibbed/cli-orchestrator#try-the-offline-mock-first) |
+
+Feedback about real installation and first-use problems is welcome through the relevant repository's Issues. See each project's license and limitations before reuse.
+
 ## Core Engineering Areas
 
 **Backend & Async:** Python, asyncio, FastAPI, Django  
@@ -25,7 +39,7 @@ Self-hosted Telegram audio and video streaming system with MTProto helper-accoun
 ### [computerpilot-mcp](https://github.com/dibbed/computerpilot-mcp)
 Cross-platform Model Context Protocol (MCP) runtime for supervised computer use, developer automation, durable execution, and recovery-aware agent workflows.
 
-- Exposes typed capabilities for filesystem editing, code intelligence and LSP, Git, testing, terminal/process execution, browser automation, durable jobs, workflows, and system inspection across Windows, Linux, and macOS, with native desktop and semantic UI Automation on Windows.
+- Exposes typed capabilities for filesystem editing, code intelligence and LSP, Git, testing, terminal/process execution, browser automation, durable jobs, workflows, and system inspection on supported Windows and Linux hosts, with native desktop and semantic UI Automation on Windows; macOS source execution is experimental.
 - Implements persistent job and workflow state, transactional mutation guards, crash/restart reconciliation, platform-specific process ownership, capability-gated backends, and verified Secure Tunnel runtime management with deterministic cross-platform release validation.
 
 ### [TenantRAG](https://github.com/dibbed/tenant-rag)
