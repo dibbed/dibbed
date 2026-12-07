@@ -1,118 +1,74 @@
 # Ali Khalili
 
-**Backend & Systems Automation Engineer**  
+**Python Backend & Automation Developer · AI Tooling · Psychology Student**
+
 [Portfolio](https://dibbed.github.io/) · [Telegram](https://t.me/dibbed) · [Email](mailto:ali0.0kh1380@gmail.com) · [GitHub](https://github.com/dibbed)
 
-Python developer focused on asynchronous backend services, MTProto automation, developer tooling, and retrieval systems. Current public projects include ComputerPilot MCP, TenantRAG, Psychology Atlas, published Python packages for speech synthesis and Telegram voice streaming, and an interactive chemistry explorer. I also study psychology, with an interest in the intersection of software and learning.
+I build asynchronous backend services, local-first AI automation tools and developer infrastructure. My work spans Model Context Protocol (MCP), retrieval systems, Telegram applications and educational software. Alongside software engineering, I study psychology and develop reproducible computational research on reaction-time measurement.
 
-## Try a project
+[Explore the portfolio](https://dibbed.github.io/) · [Try real project samples](https://dibbed.github.io/try/) · [Search project guides](https://dibbed.github.io/guides/)
 
-[Try actual project samples](https://dibbed.github.io/try/) · [Search all eleven project guides](https://dibbed.github.io/guides/)
+## Featured engineering
 
+| Project | What it does | Start with |
+| --- | --- | --- |
+| [ComputerPilot MCP](https://github.com/dibbed/computerpilot-mcp) | Local-first MCP runtime for computer use, development and automation: files, code, terminal, browser, native Windows desktop, documents, durable jobs and recovery. Windows/Linux release targets; macOS source execution is experimental. | [Read-only HTTP demo](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) · [Technical comparison](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/COMPARISON.md) · [Releases](https://github.com/dibbed/computerpilot-mcp/releases) |
+| [TenantRAG](https://github.com/dibbed/tenant-rag) | Multi-tenant FastAPI retrieval with scoped stores and caches, hashed API keys, English/Persian BM25 and dense retrieval, reranking and offline evaluation. | [Setup](https://github.com/dibbed/tenant-rag/blob/main/docs/QUICK_START.md) · [Evaluation](https://github.com/dibbed/tenant-rag/blob/main/docs/reviews/tenant-rag-hardening/rag-evaluation-report.md) |
+| [TTSKit](https://github.com/dibbed/TTSKit-multi-engine-tts) | Published Python speech synthesis SDK and CLI for Edge TTS, gTTS and offline Piper, with Persian voices and optional HTTP/Telegram integrations. | [PyPI](https://pypi.org/project/ttskit-multi-engine/) · [Listen to real audio](https://dibbed.github.io/try/#speech) · [Piper setup](https://github.com/dibbed/TTSKit-multi-engine-tts/blob/main/docs/piper_setup.md) |
+| [Telegram Voice Streamer](https://github.com/dibbed/telegram-voice-streamer) | Self-hosted voice-chat audio/video application with MTProto helper pools, playback recovery, group management, subscription credits, PostgreSQL and Redis. Published alpha package. | [PyPI](https://pypi.org/project/telegram-voice-streamer/) · [Prerequisites](https://github.com/dibbed/telegram-voice-streamer/blob/main/docs/PYPI.md) |
+| [Rahvane](https://github.com/dibbed/rahvane) | Alpha routing and travel-time evaluation backend using Valhalla, with Persian web and Android planners, route comparison and opt-in trip timing. External-provider clearance and comparative accuracy remain unestablished. | [Source and setup](https://github.com/dibbed/rahvane#readme) · [Local benchmark](https://github.com/dibbed/rahvane/blob/main/docs/routing-benchmark.md) |
 
-| Interested in | Start here |
+## Educational software
+
+| Project | What it does | Explore |
+| --- | --- | --- |
+| [Psychology Atlas](https://github.com/dibbed/psychology-atlas) | Persian-first educational platform using Django/DRF and Next.js, with knowledge graphs, neuroscience references, spaced repetition and governed scientific content. Not a clinical or diagnostic tool; repository access does not grant an open-source code license. | [Visual tour](https://github.com/dibbed/psychology-atlas#visual-tour) |
+| [Smart Periodic Table](https://github.com/dibbed/smart-periodic-table-fullstack) | Interactive Persian chemistry explorer: 118 elements, schematic 3D shell models, comparisons, practice quizzes and simplified phase estimates. React/Three.js with optional Express/SQLite backend. | [Live demo](https://dibbed.github.io/smart-periodic-table-fullstack/) · [Scientific scope](https://github.com/dibbed/smart-periodic-table-fullstack/blob/main/docs/DATA_AND_SCIENCE.md) |
+
+## Psychology & reproducible research
+
+I am interested in how cognitive-task scoring decisions affect individual-level measurement and how response sequences can be analyzed without overinterpreting behavioral patterns. The public repositories below expose computational methods, software or aggregate findings. They are exploratory, not peer-reviewed publications or validated diagnostic tools.
+
+| Public research repository | Focus |
 | --- | --- |
-| Local AI computer use and automation | [ComputerPilot read-only demo](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) |
-| Persian and offline speech | [TTSKit installation and real audio sample](https://github.com/dibbed/TTSKit-multi-engine-tts#ttskit) |
-| Multi-tenant document retrieval | [TenantRAG bilingual evaluation](https://github.com/dibbed/tenant-rag/blob/main/docs/reviews/tenant-rag-hardening/rag-evaluation-report.md) |
-| Telegram voice-chat playback | [Voice Streamer package and prerequisites](https://github.com/dibbed/telegram-voice-streamer/blob/main/docs/PYPI.md) |
-| Psychology learning software | [Psychology Atlas visual tour](https://github.com/dibbed/psychology-atlas#visual-tour) |
-| Interactive chemistry | [Open the live periodic table](https://dibbed.github.io/smart-periodic-table-fullstack/) |
-| Agent orchestration | [Run the offline CLI mock](https://github.com/dibbed/cli-orchestrator#try-the-offline-mock-first) |
+| [RT Retest Transfer](https://github.com/dibbed/rt-retest-transfer-research) | Paired Stroop/Flanker analyses of whether reaction-time trimming improves test-retest agreement. Includes exploratory protocols, aggregate results and reproducibility checks. The reported intervals do not establish a general trimming advantage. |
+| [ADHD reaction-time clustering — analysis](https://github.com/dibbed/adhd-rt-clustering-public) | Reproducible two-cohort secondary analysis of adjacency among relatively slow correct responses, accounting for task context and response frequency. Neither reported group contrast establishes greater clustering in ADHD. |
+| [ADHD reaction-time clustering — software](https://github.com/dibbed/adhd-rt-clustering-code) | MIT-licensed original Python research utility and synthetic examples for the context-conditioned adjacency statistic; software-only release, distinct from the analysis snapshot. |
 
-Feedback about real installation and first-use problems is welcome through the relevant repository's Issues. See each project's license and limitations before reuse.
+See the individual repositories for source dataset attribution, licensing scope, methods, uncertainty and reproducibility instructions. Scientific interpretation, institutional ethics and independent human review are separate from computational verification.
 
-## Core Engineering Areas
+## Practical automation & infrastructure
 
-**Backend & Async:** Python, asyncio, FastAPI, Django  
-**Messaging & Telegram:** MTProto, Pyrogram, Telethon, Telegram Bot API  
-**Databases & Caching:** PostgreSQL, Redis, MongoDB, SQLite  
-**Agents & Automation:** Model Context Protocol (MCP), Playwright  
-**Infrastructure & Systems:** Linux, systemd, Docker, Nginx  
+| Project | Purpose |
+| --- | --- |
+| [CLI Orchestrator](https://github.com/dibbed/cli-orchestrator) | Coordinates two coding CLIs through structured JSON contracts, bounded subprocess output, rate-limit stops and an offline mock. |
+| [Nginx SSL Auto](https://github.com/dibbed/nginx-ssl-auto) | Nginx reverse-proxy and Certbot configuration CLI with staged writes, validation and previous-state rollback. |
+| [Redis & Mongo Backup Tool](https://github.com/dibbed/redis-mongo-backup-tool) | Streaming binary-safe Redis exports with absolute expiry and checksums, staged MongoDB archives and explicit legacy restore. Restore is not transactional. |
+| [JobVision Auto Apply](https://github.com/dibbed/jobvision-auto-apply) | Preview-first listing review with Playwright, optional Gemini matching and atomic local records. Live submission requires explicit action and reconciliation. |
+| [IranConcert Scanner](https://github.com/dibbed/iranconcert_scanner) | Educational Playwright seating-map inspection and browser lifecycle management. Manual order submission by default; tests use offline fixtures. |
 
-## Featured Engineering Projects
+## Technical toolkit
 
-### [Telegram Voice Streamer](https://github.com/dibbed/telegram-voice-streamer) · [PyPI](https://pypi.org/project/telegram-voice-streamer/)
-Self-hosted Telegram audio and video streaming system with MTProto helper-account pools, group administration, and subscription-credit management.
+| Area | Technologies and engineering focus |
+| --- | --- |
+| Backend & async | Python, asyncio, FastAPI, Django, REST APIs |
+| Databases & coordination | PostgreSQL, Redis, MongoDB, SQLite, SQLAlchemy, Alembic |
+| AI & automation | MCP, Playwright, retrieval pipelines, vector search, code intelligence, process supervision |
+| Messaging & media | Telegram Bot API, MTProto, aiogram, Pyrogram, Telethon, FFmpeg |
+| Interfaces & infrastructure | React, TypeScript, Next.js, Linux, Windows, Docker, Nginx, GitHub Actions |
+| Research & measurement | Secondary-data analysis, reaction-time tasks, reproducible workflows, reliability estimation |
 
-- Orchestrates playback and recovery using Kurigram, PyTgCalls, and FFmpeg, with Redis-backed coordination and asynchronous PostgreSQL persistence.
-- Isolates instances through dedicated databases, scoped Redis keys, separate runtime directories, and explicit distributed-lock ownership.
-- Distributes a Python 3.11/3.12 application CLI through PyPI Trusted Publishing (initial alpha release 0.1.0), with CI validation of wheel installation, database migrations, and real Redis/PostgreSQL lock contention.
+My private and client work also includes asynchronous Telegram services, operational backends, migration tooling and service automation. Those repositories and customer information are not published here.
 
-### [computerpilot-mcp](https://github.com/dibbed/computerpilot-mcp)
-Local-first Model Context Protocol (MCP) runtime for computer use, software development, document operations, and durable automation.
+## Education
 
-- Exposes typed capabilities for filesystem editing, code intelligence and LSP, Git, testing, terminal/process execution, browser automation, document operations, durable jobs, workflows, and system inspection on supported Windows and Linux hosts, with native desktop and semantic UI Automation on Windows; macOS source execution is experimental.
-- Implements persistent job and workflow state, transactional mutation guards, crash/restart reconciliation, platform-specific process ownership, capability-gated backends, and managed Secure Tunnel runtime support. [First-use example](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/examples/read-only-demo.md) and [technical comparison](https://github.com/dibbed/computerpilot-mcp/blob/main/docs/COMPARISON.md) describe the practical workflow and trade-offs.
+- Bachelor's studies in Psychology (in progress)
+- Associate Degree in Computer Studies
 
-### [TenantRAG](https://github.com/dibbed/tenant-rag)
-FastAPI retrieval framework designed around tenant-scoped authentication, data isolation, and semantic search.
+## Explore, verify, contribute
 
-- Separates vector storage and semantic caching by tenant, with authenticated request boundaries.
-- Uses hashed API keys, request validation, and documented security constraints. Storage isolation is not presented as encryption at rest.
-- Implements bilingual English/Persian BM25 and dense retrieval fusion, reranking, and tenant-scoped cache invalidation. The [offline evaluation report](https://github.com/dibbed/tenant-rag/blob/main/docs/reviews/tenant-rag-hardening/rag-evaluation-report.md) documents a versioned 160-query corpus (100 development, 60 held-out), deterministic scoring, and its limits; these are not live LLM quality claims.
+- [Public engineering case studies](https://dibbed.github.io/)
+- [Searchable project guides](https://dibbed.github.io/guides/) and [sample gallery](https://dibbed.github.io/try/)
+- [All public repositories](https://github.com/dibbed?tab=repositories)
 
-### [Psychology Atlas](https://github.com/dibbed/psychology-atlas)
-Persian-first educational psychology platform with Django/DRF, Next.js, and sourced knowledge graphs.
-
-- Organizes educational psychology content, Brain Atlas references, and assessment instrument metadata.
-- Documents scientific provenance and licensing boundaries; it is not a diagnostic or clinical tool.
-
-### [Smart Periodic Table](https://github.com/dibbed/smart-periodic-table-fullstack)
-Persian-first educational chemistry explorer built with React, Three.js, Express and SQLite.
-
-- Covers 118 element records from one canonical dataset, with search, comparisons, practice quizzes and schematic 3D shell models.
-- Uses conservative, simplified phase estimates and distinguishes unavailable and predicted data; see [scientific limitations and provenance](https://github.com/dibbed/smart-periodic-table-fullstack/blob/main/docs/DATA_AND_SCIENCE.md).
-- **[Live demo](https://dibbed.github.io/smart-periodic-table-fullstack/)** runs statically on GitHub Pages; the same React UI can use the Express/SQLite API locally. [CI and browser tests](https://github.com/dibbed/smart-periodic-table-fullstack/actions/workflows/ci.yml) check both runtimes, including mobile interaction.
-
-### [cli-orchestrator](https://github.com/dibbed/cli-orchestrator)
-Dual-agent execution harness managing task delegation between an orchestrator and a separate worker subprocess.
-
-- Uses separate worker directories, bounded output capture and structured JSON contracts; subprocess separation is not a security sandbox.
-- Handles timeouts, nonzero exits, rate limits and malformed outputs, with best-effort process-tree cleanup. [Offline CI](https://github.com/dibbed/cli-orchestrator/actions/workflows/ci.yml) verifies mock workflows on Windows and Linux.
-
-### [TTSKit](https://github.com/dibbed/TTSKit-multi-engine-tts) · [PyPI](https://pypi.org/project/ttskit-multi-engine/)
-
-Published Python text-to-speech SDK and CLI with Edge TTS, gTTS, and offline Piper voices, focused on Persian speech. Install with `pip install ttskit-multi-engine`.
-
-- Optional FastAPI, Telegram adapters, Redis and audio-processing extras; pinned local voice downloads with SHA-256 verification.
-- Configurable API authentication, engine-aware fallback, and process-safe disk-cache transactions; verified Python 3.11/3.12 CI, Docker and package publication.
-- [Persian CPU benchmark and audio samples](https://github.com/dibbed/TTSKit-multi-engine-tts/blob/main/docs/benchmark-persian.md) and [public releases](https://github.com/dibbed/TTSKit-multi-engine-tts/releases). Benchmark results are environment-specific, not production throughput claims.
-
-### [iranconcert_scanner](https://github.com/dibbed/iranconcert_scanner)
-Playwright-based seating-map inspection project with guarded browser lifecycle and manual order submission by default.
-
-- Analyzes venue seating layouts via injected DOM scripts to detect contiguous available seat blocks matching party-size requirements.
-- Validates local configuration, bounds selection actions, prevents duplicate clicks and closes partially initialized browser resources. [Regression tests](https://github.com/dibbed/iranconcert_scanner/actions/workflows/ci.yml) use offline fixtures, not live ticket purchases.
-
-## Production / Private Systems
-
-### Knowledge Graph & Educational Content Engine
-Relational backend powering structured domain knowledge graphs, comparative entities, and student study workflows.
-
-- Modeled relational domain graphs in Django using composite indexing and integrity constraints preventing direct self-referential edges.
-- Maintained database performance via PostgreSQL connection persistence (`CONN_MAX_AGE`), query budgets to eliminate N+1 regressions, and cached graph materialization.
-
-### Proxy Infrastructure & Network Routing Automation
-Configuration automation and management backends for multi-node proxy panels operating under restricted network environments.
-
-- Built SingBox and Xray configuration pipelines generating dynamic routing rules, outbound protocol selections, and configuration distribution across nodes.
-- Reconciled non-custodial TRC-20 payments via Tronpy using persisted transaction tracking and Redis duplicate-processing guards (`SET NX`).
-
-### Telegram MTProto Automation & Multi-Session Worker Pools
-Worker pools coordinating messaging and channel administration across concurrent MTProto client sessions.
-
-- Managed concurrent Pyrogram and Telethon client sessions with per-account proxy routing and automated session lifecycle management.
-- Dispatched background tasks through Redis priority queues, applying token-bucket rate limiting and adaptive backoff to handle Telegram `FloodWait` responses.
-
-### Host Monitoring & Process Supervision Daemons
-Background service watchdogs tracking host health and recovering failed application processes.
-
-- Monitored CPU and memory saturation, open file descriptors, and socket availability using `psutil` polling loops.
-- Handled threshold-based process recovery, diagnostic crash logging, and failure alerting to administrative Telegram channels.
-
-## Other Projects
-
-- [jobvision-auto-apply](https://github.com/dibbed/jobvision-auto-apply) — Playwright listing filters with atomic local state, optional Gemini matching and preview-only default; live attempts require explicit confirmation and pending-state review.
-- [nginx-ssl-auto](https://github.com/dibbed/nginx-ssl-auto) — Nginx reverse proxy and Certbot provisioning CLI with configuration validation, staged writes, previous-state rollback and offline regression tests.
-- [redis-mongo-backup-tool](https://github.com/dibbed/redis-mongo-backup-tool) — Streaming binary-safe Redis backups with integrity checks and absolute expiry, plus staged MongoDB archives and explicit legacy restore support.
+Project-specific README files, source-linked tests, release artifacts and CI runs are the evidence for capabilities; automated checks are not independent certification. Published packages and source versions may differ. Bug reports and first-use feedback are welcome where applicable; check each repository's license before reusing its code or content.
