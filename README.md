@@ -3,7 +3,7 @@
 **Backend & Systems Automation Engineer**  
 [Portfolio](https://dibbed.github.io/) · [Telegram](https://t.me/dibbed) · [Email](mailto:ali0.0kh1380@gmail.com) · [GitHub](https://github.com/dibbed)
 
-Python developer focused on asynchronous backend services, MTProto automation, developer tooling, and retrieval systems. Current public projects include ComputerPilot MCP, TenantRAG, Psychology Atlas, and an interactive chemistry explorer. I also study psychology, with an interest in the intersection of software and learning.
+Python developer focused on asynchronous backend services, MTProto automation, developer tooling, and retrieval systems. Current public projects include ComputerPilot MCP, TenantRAG, Psychology Atlas, the published TTSKit speech SDK, and an interactive chemistry explorer. I also study psychology, with an interest in the intersection of software and learning.
 
 ## Core Engineering Areas
 
@@ -52,11 +52,13 @@ Dual-agent execution harness managing task delegation between an orchestrator mo
 - Isolates worker subshells in dedicated directories using subprocess stdin decoupling (`subprocess.DEVNULL`) and fenced JSON message contracts.
 - Catches command timeouts, rate limits, and malformed outputs through mapped exit codes and regex stream inspection.
 
-### [TTSKit-multi-engine-tts](https://github.com/dibbed/TTSKit-multi-engine-tts)
-Asynchronous text-to-speech service and Telegram bot supporting multi-engine routing with first-class Persian text handling.
+### [TTSKit](https://github.com/dibbed/TTSKit-multi-engine-tts) · [PyPI](https://pypi.org/project/ttskit-multi-engine/)
 
-- Unifies Edge-TTS, Google TTS, and Piper-TTS behind an async interface with language-based engine routing and FFmpeg audio transcoding.
-- Normalizes Persian text via diacritics inference and RTL formatting, serving requests through FastAPI endpoints and Telegram bot adapters backed by Redis caching.
+Published Python text-to-speech SDK and CLI with Edge TTS, gTTS, and offline Piper voices, focused on Persian speech. Install with `pip install ttskit-multi-engine`.
+
+- Optional FastAPI, Telegram adapters, Redis and audio-processing extras; pinned local voice downloads with SHA-256 verification.
+- Configurable API authentication, engine-aware fallback, and process-safe disk-cache transactions; verified Python 3.11/3.12 CI, Docker and package publication.
+- [Persian CPU benchmark and audio samples](https://github.com/dibbed/TTSKit-multi-engine-tts/blob/main/docs/benchmark-persian.md) and [public releases](https://github.com/dibbed/TTSKit-multi-engine-tts/releases). Benchmark results are environment-specific, not production throughput claims.
 
 ### [iranconcert_scanner](https://github.com/dibbed/iranconcert_scanner)
 Automated seat detection and reservation scanner for ticket checkout flows using Playwright.
