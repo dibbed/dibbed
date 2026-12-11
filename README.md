@@ -4,7 +4,7 @@
 
 I build asynchronous backend systems, developer tools, and intelligent automation. I also study psychology and explore human cognition through reproducible computational research.
 
-[Portfolio](https://dibbed.github.io/) · [Download CV](https://dibbed.github.io/resume.pdf) · [Email](mailto:ali0.0kh1380@gmail.com) · [Telegram](https://t.me/dibbed)
+[Portfolio](https://dibbed.github.io/) · [Download CV](https://dibbed.github.io/resume.pdf) · [Choose a CV](https://dibbed.github.io/#resumes) · [فارسی](https://dibbed.github.io/fa/) · [Email](mailto:ali0.0kh1380@gmail.com) · [Telegram](https://t.me/dibbed)
 
 ## Work with me
 
