@@ -6,7 +6,7 @@ I build asynchronous backend systems, developer tools, and intelligent automatio
 
 [Portfolio](https://dibbed.github.io/) · [Download CV](https://dibbed.github.io/resume.pdf) · [Choose a CV](https://dibbed.github.io/#resumes) · [فارسی](https://dibbed.github.io/fa/) · [Email](mailto:ali0.0kh1380@gmail.com) · [Telegram](https://t.me/dibbed)
 
-[LinkedIn](https://www.linkedin.com/in/ali-khalili-dibbed/) · [X](https://x.com/ItsDibbed) · [Reddit](https://www.reddit.com/user/Dibbedusername/)
+[LinkedIn](https://www.linkedin.com/in/itsdibbed/) · [X](https://x.com/ItsDibbed) · [Reddit](https://www.reddit.com/user/Dibbedusername/)
 
 ## Work with me
 
