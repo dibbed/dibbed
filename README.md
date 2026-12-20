@@ -1,10 +1,12 @@
-# Ali Khalili
+# Ali Khalili (Dibbed)
 
 **Python Backend Engineer | AI & Automation**
 
-I build asynchronous backend systems, developer tools, and intelligent automation. I also study psychology and explore human cognition through reproducible computational research.
+I build asynchronous backend systems, developer tools, and intelligent automation. I also study psychology and explore human cognition through reproducible computational research. As Dibbed, I create Persian animated comedy on [YouTube](https://www.youtube.com/@ItsDibbed) and [Instagram](https://www.instagram.com/itsDibbed/).
 
 [Portfolio](https://dibbed.github.io/) · [Download CV](https://dibbed.github.io/resume.pdf) · [Choose a CV](https://dibbed.github.io/#resumes) · [فارسی](https://dibbed.github.io/fa/) · [Email](mailto:ali0.0kh1380@gmail.com) · [Telegram](https://t.me/dibbed)
+
+[LinkedIn](https://www.linkedin.com/in/ali-khalili-dibbed/) · [X](https://x.com/Dibbed_) · [Reddit](https://www.reddit.com/user/Dibbedusername/)
 
 ## Work with me
 
