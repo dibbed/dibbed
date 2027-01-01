@@ -6,7 +6,7 @@ I'm Ali Khalili, professionally known as **Dibbed** and **ItsDibbed**. I build a
 
 [Official website](https://dibbed.github.io/) · [About Ali Khalili](https://dibbed.github.io/about/) · [ItsDibbed creator page](https://dibbed.github.io/creator/) · [Download CV](https://dibbed.github.io/resume.pdf) · [فارسی](https://dibbed.github.io/fa/) · [Email](mailto:ali0.0kh1380@gmail.com)
 
-[LinkedIn @itsdibbed](https://www.linkedin.com/in/itsdibbed/) · [X @ItsDibbed](https://x.com/ItsDibbed) · [Reddit u/Dibbedusername](https://www.reddit.com/user/Dibbedusername/) · [DEV @dibbed](https://dev.to/dibbed)
+[LinkedIn @itsdibbed](https://www.linkedin.com/in/itsdibbed/) · [X @ItsDibbed](https://x.com/ItsDibbed) · [Reddit u/Dibbedusername](https://www.reddit.com/user/Dibbedusername/) · [DEV @dibbed](https://dev.to/dibbed) · [Telegram @dibbed](https://t.me/dibbed)
 
 ## Work with me
 
