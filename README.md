@@ -1,12 +1,12 @@
-# Ali Khalili (Dibbed)
+# Ali Khalili (Dibbed / ItsDibbed)
 
 **Python Backend Engineer | AI & Automation**
 
-I build asynchronous backend systems, developer tools, and intelligent automation. I also study psychology and explore human cognition through reproducible computational research. As Dibbed, I create Persian animated comedy on [YouTube](https://www.youtube.com/@ItsDibbed) and [Instagram](https://www.instagram.com/itsDibbed/).
+I'm Ali Khalili, professionally known as **Dibbed** and **ItsDibbed**. I build asynchronous backend systems, developer tools, and intelligent automation. I also study psychology and explore human cognition through reproducible computational research. As **ItsDibbed**, I create Persian animated comedy and short-form videos on [YouTube @ItsDibbed](https://www.youtube.com/@ItsDibbed) and [Instagram @ItsDibbed](https://www.instagram.com/itsDibbed/).
 
-[Portfolio](https://dibbed.github.io/) · [Download CV](https://dibbed.github.io/resume.pdf) · [Choose a CV](https://dibbed.github.io/#resumes) · [فارسی](https://dibbed.github.io/fa/) · [Email](mailto:ali0.0kh1380@gmail.com) · [Telegram](https://t.me/dibbed)
+[Official website](https://dibbed.github.io/) · [About Ali Khalili](https://dibbed.github.io/about/) · [ItsDibbed creator page](https://dibbed.github.io/creator/) · [Download CV](https://dibbed.github.io/resume.pdf) · [فارسی](https://dibbed.github.io/fa/) · [Email](mailto:ali0.0kh1380@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/itsdibbed/) · [X](https://x.com/ItsDibbed) · [Reddit](https://www.reddit.com/user/Dibbedusername/) · [DEV articles](https://dev.to/dibbed)
+[LinkedIn @itsdibbed](https://www.linkedin.com/in/itsdibbed/) · [X @ItsDibbed](https://x.com/ItsDibbed) · [Reddit u/Dibbedusername](https://www.reddit.com/user/Dibbedusername/) · [DEV @dibbed](https://dev.to/dibbed)
 
 ## Work with me
 
@@ -19,7 +19,7 @@ Open to full-time opportunities, freelance projects, and technical collaboration
 
 My private and client work includes Telegram services, operational backends, and service automation.
 
-**[Discuss a project](mailto:ali0.0kh1380@gmail.com) · [Message me on Telegram](https://t.me/dibbed)**
+**[Discuss a project](mailto:ali0.0kh1380@gmail.com)**
 
 ## Featured projects
 
